@@ -1,0 +1,233 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Corpo */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #fdfaf6; /* bege clarinho */
+  color: #333;
+  line-height: 1.6;
+  transition: background 0.5s ease;
+}
+
+/* Navbar */
+nav {
+  background: linear-gradient(90deg, #fff8f0, #fdf4e3);
+  padding: 1rem 3rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  transition: all 0.3s ease;
+}
+
+nav h1 {
+  font-size: 2rem;
+  color: #a66f3c; /* marrom/bege escuro */
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+nav a {
+  margin-left: 2rem;
+  text-decoration: none;
+  color: #735c46;
+  font-weight: 500;
+  padding-bottom: 4px;
+  transition: color 0.3s, border-bottom 0.3s;
+}
+
+nav a:hover {
+  color: #a66f3c;
+  border-bottom: 2px solid #a66f3c;
+}
+
+nav a.active {
+  color: #a66f3c;
+  border-bottom: 2px solid #a66f3c;
+  font-weight: 600;
+}
+
+/* Main content */
+main {
+  padding: 4rem 2rem 2rem;
+  min-height: 75vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  transition: background 0.5s ease;
+}
+
+/* Container centralizado */
+.page-container {
+  max-width: 1000px;
+  width: 100%;
+  background: linear-gradient(145deg, #fffef9, #fef7e6);
+  padding: 3rem 4rem;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+  transition: all 0.3s ease;
+}
+
+/* Títulos */
+h2 {
+  font-size: 2.25rem;
+  margin-bottom: 1.5rem;
+  color: #a66f3c;
+  text-align: center;
+  background: linear-gradient(90deg, #d9bfa2, #a66f3c);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Parágrafos */
+p {
+  margin-bottom: 1rem;
+  color: #735c46;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  transition: color 0.3s ease;
+}
+
+/* Botões */
+button {
+  background: linear-gradient(90deg, #a66f3c, #d9bfa2);
+  color: #fff;
+  padding: 0.8rem 2.5rem;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1.1rem;
+  transition: background 0.3s, transform 0.2s, box-shadow 0.3s;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+button:hover {
+  background: linear-gradient(90deg, #d9bfa2, #a66f3c);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+/* Footer */
+footer {
+  background: linear-gradient(90deg, #fef7e6, #fff8f0);
+  color: #735c46;
+  text-align: center;
+  padding: 2rem;
+  font-size: 0.95rem;
+  margin-top: auto;
+  box-shadow: 0 -2px 12px rgba(0,0,0,0.05);
+  transition: background 0.5s ease;
+}
+
+/* Cards */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2.5rem;
+  margin-top: 2rem;
+}
+
+.card {
+  background: linear-gradient(145deg, #fffef9, #fdf4e3);
+  border-radius: 16px;
+  padding: 2.5rem 2rem;
+  text-align: center;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  transition: transform 0.3s, box-shadow 0.3s, background 0.5s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 32px rgba(0,0,0,0.12);
+  background: linear-gradient(145deg, #fdf4e3, #fffef9);
+}
+
+.card-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  color: #a66f3c;
+}
+
+.card-title {
+  font-size: 1.75rem;
+  margin-bottom: 1rem;
+  font-weight: 600;
+  color: #a66f3c;
+}
+
+.card-description {
+  font-size: 1.05rem;
+  color: #735c46;
+  line-height: 1.6;
+}
+
+/* Contact Form */
+.contact-form {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #735c46;
+}
+
+input {
+  padding: 0.75rem 1rem;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  transition: border-color 0.3s, box-shadow 0.3s, background 0.3s;
+  background: #fffdf7;
+}
+
+input:focus {
+  outline: none;
+  border-color: #a66f3c;
+  box-shadow: 0 0 6px rgba(166,111,60,0.3);
+}
+
+.error {
+  color: #dc2626;
+  font-size: 0.9rem;
+  margin-top: 0.3rem;
+}
+
+.success {
+  color: #16a34a;
+  font-size: 1rem;
+  margin-top: 1rem;
+  font-weight: 600;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .page-container {
+    padding: 2rem;
+  }
+
+  nav {
+    padding: 1rem 2rem;
+  }
+
+  h2 {
+    font-size: 2rem;
+  }
+}
