@@ -10,16 +10,14 @@ function Contactos() {
   const [errors, setErrors] = useState({});
   const [successMsg, setSuccessMsg] = useState("");
 
-  // Atualiza os campos do formulário
   const handleChange = (e) => {
     setFormData({
       ...formData,
       [e.target.name]: e.target.value
     });
-    setErrors({ ...errors, [e.target.name]: "" }); // limpa erro ao digitar
+    setErrors({ ...errors, [e.target.name]: "" });
   };
 
-  // Validação simples do formulário
   const validate = () => {
     const newErrors = {};
     if (!formData.nome.trim()) newErrors.nome = "Nome é obrigatório";
@@ -37,10 +35,9 @@ function Contactos() {
       setErrors(validationErrors);
       setSuccessMsg("");
     } else {
-      // Sucesso
       setErrors({});
       setSuccessMsg("Mensagem enviada com sucesso!");
-      setFormData({ nome: "", email: "", assunto: "" }); // limpa formulário
+      setFormData({ nome: "", email: "", assunto: "" });
     }
   };
 

@@ -1,4 +1,4 @@
-export default function Footer() {
+function Footer() {
   const ano = new Date().getFullYear();
   return (
     <footer>
@@ -6,3 +6,5 @@ export default function Footer() {
     </footer>
   );
 }
+
+export default Footer;
